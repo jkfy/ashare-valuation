@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "stock_code": "000000",
+    "stock_name": "示例公司（虚构）",
+    "as_of": "2026-09-30",
+    "source_note": "脚本合成示例，非真实行情或财务数据",
+    "note": "合成示例数据，非真实公司；仅演示输入结构与图表版式。",
+    "data_sources": [
+      {
+        "item": "股价、业绩柱、滚动PE全部序列",
+        "source": "脚本按固定随机种子合成",
+        "date": "2026-09-30"
+      }
+    ]
+  },
+  "window_years": 8,
+  "window_start_exclusive": "2018-09-30",
+  "window_end": "2026-09-30",
+  "data_sources": [
+    {
+      "item": "股价、业绩柱、滚动PE全部序列",
+      "source": "脚本按固定随机种子合成",
+      "date": "2026-09-30"
+    }
+  ],
+  "charts_requested": "all",
+  "warnings": [],
+  "files": [
+    "assets\\chart-previews\\000000_price_performance_8y.png",
+    "assets\\chart-previews\\000000_price_performance_8y.svg",
+    "assets\\chart-previews\\000000_pe_band_8y.png",
+    "assets\\chart-previews\\000000_pe_band_8y.svg"
+  ],
+  "price_performance": {
+    "actual_start": "2018-10-05",
+    "actual_end": "2026-09-30",
+    "price_points": 418,
+    "performance_bars": 32,
+    "price_label": "未复权周收盘价",
+    "price_unit": "元/股",
+    "price_first": 21.73,
+    "price_last": 37.78,
+    "performance_label": "TTM 总营收",
+    "performance_unit": "亿元",
+    "performance_first": 68.29,
+    "performance_last": 208.84,
+    "performance_periods": {
+      "first": "2018Q4",
+      "last": "2026Q3"
+    },
+    "files": [
+      "000000_price_performance_8y.png",
+      "000000_price_performance_8y.svg"
+    ]
+  },
+  "pe_band": {
+    "actual_start": "2018-10-05",
+    "actual_end": "2026-09-30",
+    "window_start_exclusive": "2018-09-30",
+    "input_points_in_window": 418,
+    "valid_positive_observations": 418,
+    "excluded_nonpositive_or_missing": 0,
+    "mean": 24.008636,
+    "std_sample": 8.491364,
+    "upper_1sd": 32.5,
+    "lower_1sd": 15.517273,
+    "latest_date": "2026-09-30",
+    "latest_pe": 17.72,
+    "latest_zscore": -0.740592,
+    "files": [
+      "000000_pe_band_8y.png",
+      "000000_pe_band_8y.svg"
+    ]
+  }
+}

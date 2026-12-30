@@ -1,0 +1,9 @@
+# A股估值技能运行依赖
+#
+# Python 解释器：>= 3.10（本技能在 CPython 3.12.1 上验证）
+# pip 不能解析独立的 Python 版本约束，因此解释器要求写在此处，安装前请先确认版本。
+#
+# scripts/valuation.py：仅使用 Python 标准库，无需安装第三方库。
+# scripts/history_charts.py：核心逻辑使用标准库，渲染 PNG/SVG 时需要 matplotlib。
+# 数据获取工具（同花顺官方 SDK、akshare 等）由运行环境按需另行安装，不是本技能脚本的必需依赖。
+matplotlib>=3.10.3,<3.11
